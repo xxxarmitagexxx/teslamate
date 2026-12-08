@@ -57,6 +57,7 @@ Grafana no longer bundles its PostgreSQL data source since 13.2, so with Grafana
 - build(deps): bump ecto_sql from 3.14.0 to 3.15.0 in /elixir, and omit the ignored `nul` column option so a fresh database migrates (#6027 - @swiffer)
 - build(deps): update flake.lock (#6046)
 - build(nix): pin the devenv PostgreSQL to 19, since nixpkgs 26.11 moved the unversioned alias to 18 (#6050 - @JakobLichterfeld)
+- build(deps): bump localize from 1.11.0 to 1.12.1 and localize_web from 1.4.0 to 1.7.0 in /elixir
 
 #### Dashboards
 
